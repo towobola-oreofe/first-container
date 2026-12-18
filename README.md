@@ -2,9 +2,12 @@ cat >> README.md << 'EOF'
 # Your First Container
 
 Hands-on lab covering docker run, the container lifecycle, port mapping, logs, and exec.
-understanding on more ways docker is used in containerisation
+understanding on more ways docker is used in containerisation.
 
-## Commands Covered
+# Challenges Faced
+trouble in understanding more complex commands
+
+# Commands Covered
 
 ```bash
 docker run alpine echo "Hello, container!"
